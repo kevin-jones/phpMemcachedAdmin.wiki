@@ -5,3 +5,8 @@ phpMemcachedAdmin is a tool that allows you to monitor a memcached server very e
 So we added live charts that stream memcached stats onto a everlasting, smooth HTML5-powered line graph.
 
 For the charts we use the amazing Smoothie Charts https://github.com/joewalnes/smoothie/
+
+Example chart showing some memcached stats:
+
+[[https://github.com/kevin-jones/phpMemcachedAdmin/blob/master/Public/Images/chart1.png|alt=memcached stats chart]]
+
